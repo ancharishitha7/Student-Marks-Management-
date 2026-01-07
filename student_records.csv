@@ -1,0 +1,52 @@
+Student_Name,Roll_Number,Section,Marks,Total_Marks,Average_Marks,Result,Grade
+A.Srija,AV.SC.U4CSE24057,CSE,"[77, 77, 64, 98, 84]",400,80.0,Pass,A
+S Khyathisree ,AV.SC.U4AIE24052,AIE,"[45, 65, 71, 38, 89]",308,61.6,Pass,B
+J.Jaya pranathi,AV.SC.U4AIE24216,AIE,"[76, 43, 99, 77, 71]",366,73.2,Pass,B
+Magarla Charishma,AV.SC.U4AIE24228,AIE,"[33, 63, 31, 74, 68]",269,53.8,Fail,C
+Chemuturi Poorna Sindhuja,AV.SC.U4AIE24116 ,AIE,"[78, 41, 58, 98, 78]",353,70.6,Pass,B
+Abburi Sravan Sai,AV.SC.U4AIE24110,AIE,"[88, 66, 34, 58, 67]",313,62.6,Fail,B
+Ganduri Sai Kousik,AV.SC.U4AIE24001,AIE,"[97, 36, 58, 45, 89]",325,65.0,Pass,B
+K. Venkata Sahith,AV.SC.U4AIE24015,AIE,"[59, 67, 98, 97, 48]",369,73.8,Pass,B
+Y Bhaargavaram,AV.SC.U4AIE24031,AIE,"[32, 70, 49, 94, 32]",277,55.4,Fail,C
+M.Pranav surya chowdary,AV.SC.U4AIE24061,AIE,"[48, 41, 63, 70, 89]",311,62.2,Pass,B
+Eswar Chow Gorantla,AV.SC.U4AIE24230,AIE,"[98, 68, 54, 92, 59]",371,74.2,Pass,B
+Vuyyuri Uma Nagamahendra,AV.SC.U4AIE24212,AIE,"[53, 90, 93, 69, 61]",366,73.2,Pass,B
+Allampati Sushanth,AV.SC.U4AIE24257,AIE,"[59, 30, 67, 33, 65]",254,50.8,Fail,C
+Vishnumolakala Karthik,AV.SC.U4AIE24102,AIE,"[40, 64, 55, 60, 62]",281,56.2,Pass,C
+Aishwarya,AV.SC.U4AIE24255,AIE,"[53, 79, 80, 99, 85]",396,79.2,Pass,A
+P Shankar Narayana,AV.SC.U4AIE24245,AIE,"[81, 30, 39, 96, 88]",334,66.8,Fail,B
+Pabbisetty S P V Sujith Kumar,AV.SC.U4AIE24243,AIE,"[85, 96, 87, 95, 71]",434,86.8,Pass,A
+Ganti Medha Ramani ,AV.SC.U4AIE24238,AIE,"[51, 82, 54, 78, 60]",325,65.0,Pass,B
+Tejitha paleru,AV.EN.U4CCE24014,CCE,"[32, 62, 72, 37, 63]",266,53.2,Fail,C
+Triveda paleru,AV.EN.U4CCE24042,CCE,"[62, 82, 75, 66, 95]",380,76.0,Pass,A
+Pedamallu Sai Kiranmai ,AV.EN.U4CCE24043,CCE,"[75, 92, 82, 42, 40]",331,66.2,Pass,B
+Yerneni Yashaswini ,AV.EN.U4CCE24046,CCE,"[88, 55, 65, 34, 74]",316,63.2,Fail,B
+Maragani Sri Sai Ritesh,AV.EN.U4CCE24065,CCE,"[92, 59, 47, 97, 65]",360,72.0,Pass,B
+Aryasomayajula Hari Vallabh,AV.EN.U4CCE24030,CCE,"[59, 54, 100, 45, 46]",304,60.8,Pass,B
+Apoorv Deshmukh,AV.EN.U4CCE24006,CCE,"[99, 46, 31, 71, 35]",282,56.4,Fail,C
+Munipalli Ram Charan Tej,AV.EN.U4CCE24004,CCE,"[60, 96, 51, 65, 61]",333,66.6,Pass,B
+Vishnu Chaitanya Garapati,AV.EN.U4CCE24036,CCE,"[32, 30, 80, 100, 78]",320,64.0,Fail,B
+Neruturi Venkata Jaswanth,AV.EN.U4CCE24062,CCE,"[99, 86, 36, 95, 35]",351,70.2,Pass,B
+Yarlagadda Amalson Gabriel ,AV.EN.U4CCE24039,CCE,"[57, 38, 48, 71, 54]",268,53.6,Pass,C
+E.Kundan Sri Vyshnavi,AV.EN.U4CCE24064,CCE,"[33, 43, 95, 34, 59]",264,52.8,Fail,C
+Shravani J,AV.SC.U4CSE24105,CSE,"[68, 60, 42, 78, 58]",306,61.2,Pass,B
+Mehuli Sarkar ,AV.SC.U4CSE24130,CSE,"[93, 33, 99, 41, 54]",320,64.0,Fail,B
+M.Sai Mokshitha,AV.SC.U4CSE24150 ,CSE,"[91, 34, 30, 42, 72]",269,53.8,Fail,C
+M.Pranavi,AV.SC.U4CSE24151,CSE,"[42, 65, 72, 41, 72]",292,58.4,Pass,C
+Arpita Gupta ,AV.SC.U4CSE24302,CSE,"[99, 61, 100, 79, 84]",423,84.6,Pass,A
+Babburi Sai Rishitha,AV.SC.U4CSE24008,CSE,"[34, 84, 52, 82, 33]",285,57.0,Fail,C
+Nandini Kodavati,AV.SC.U4CSE24016,CSE,"[53, 39, 35, 54, 32]",213,42.6,Fail,D
+S. Durga Bhavyasri,AV.SC.U4CSE24205,CSE,"[76, 58, 49, 51, 56]",290,58.0,Pass,C
+Srishti Pandey ,AV.SC.U4CSE24250,CSE,"[66, 80, 91, 38, 36]",311,62.2,Pass,B
+Seelaboyina Mohana Maheswari ,AV.SC.U4CSE24323,CSE,"[31, 90, 86, 75, 78]",360,72.0,Fail,B
+Chaitanya raja reddy,AV.SC.U4CSE24314,CSE,"[85, 90, 30, 46, 47]",298,59.6,Fail,C
+Hanumanthu Bharath,AV.SC.U4CSE24112,CSE,"[53, 69, 41, 38, 68]",269,53.8,Pass,C
+Inti Santhosh Kumar,AV.SC.U4CSE24125,CSE,"[97, 44, 61, 73, 83]",358,71.6,Pass,B
+Vijay kumar,AV.SC.U4CSE24127,CSE,"[92, 52, 92, 42, 63]",341,68.2,Pass,B
+A.Praveen Prem Sai,AV.SC.U4CSE24002,CSE,"[89, 70, 66, 31, 93]",349,69.8,Fail,B
+B Rohan Sai,AV.SC.U4CSE24006,CSE,"[31, 59, 91, 40, 62]",283,56.6,Fail,C
+Chetan Siva ,AV.SC.U4CSE24032,CSE,"[93, 85, 97, 72, 77]",424,84.8,Pass,A
+Davis J.Johney,AV.SC.U4CSE24040,CSE,"[33, 90, 66, 90, 66]",345,69.0,Fail,B
+M.Nikhil Sai,AV.SC.U4CSE24041,CSE,"[52, 84, 31, 90, 47]",304,60.8,Fail,B
+ANCHA RISHITHA,AV.SC.U4CSE24211,CSE,"[73, 96, 78, 96, 36]",379,75.8,Pass,A
+Ancha Srilakshmi,AV.SC.U4CSE24005,CCE,"[88, 98, 78, 89, 99]",452,90.4,Pass,O
